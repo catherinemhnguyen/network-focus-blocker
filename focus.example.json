@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "start": 9,
+  "end": 17,
+  "deny": [
+    "reddit.com",
+    "youtube.com"
+  ],
+  "allow": []
+}
