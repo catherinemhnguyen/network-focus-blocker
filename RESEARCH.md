@@ -1,0 +1,2 @@
+# Evaluation plan
+Measure blocked-domain recall, allowed-domain false positive rate, DNS latency (median/p95), and availability under upstream failure. Compare against unfiltered DNS and browser-only blocking under a controlled test network. Test subdomains, allowlist precedence, overnight schedules, caching, TCP fallback, and encrypted-DNS bypass. User studies require consent, a reversible setup, and applicable ethics review. Never collect raw browsing history by default. No evaluation results yet.
