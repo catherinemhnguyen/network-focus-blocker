@@ -1,0 +1,2 @@
+# Network Focus Blocker
+Consent-based domain filtering policy prototype for a user-managed network. Run `python policy.py reddit.com`; tests: `python -m unittest`. Dashboard: `pip install -r requirements.txt` then `streamlit run dashboard.py`. This simulates decisions only; it does not intercept DNS or alter network settings. Roadmap: local DNS integration, scheduling, explicit emergency override, privacy-preserving metrics, latency and blocking evaluation.
