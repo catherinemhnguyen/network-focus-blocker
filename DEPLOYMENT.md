@@ -1,0 +1,2 @@
+# Private preview
+Use a private/authenticated Streamlit hosting environment or run locally. Install `pip install -r requirements.txt` and launch `streamlit run dashboard.py --server.address 0.0.0.0 --server.port 8501`. Use the preview branch for testing; keep main stable. Hosted dashboard is a simulator only. The DNS server must run on the user's own authorized network; never expose it as a public resolver.
